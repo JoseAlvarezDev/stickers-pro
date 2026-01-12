@@ -1,0 +1,58 @@
+# Archivos de compilación de Gradle
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Archivos de Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# NDK
+obj/
+.externalNativeBuild/
+
+# Rust
+rust/target/
+rust/Cargo.lock
+**/*.rs.bk
+
+# Bibliotecas nativas compiladas
+app/src/main/jniLibs/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# APK y AAB
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystore
+*.jks
+*.keystore
+
+# Archivos temporales
+temp*.gif
+temp*.webp
+*.tmp
+resized.gif
+*.bak
+
+# VSCode
+.vscode/
+
+# Build outputs
+app/build/
+build/

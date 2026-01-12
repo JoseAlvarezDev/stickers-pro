@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme for the app - Compose handles Material 3 -->
+    <style name="Theme.StickersPRO" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/purple_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/icon_pro</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/pink_accent</item>
+        <item name="postSplashScreenTheme">@style/Theme.StickersPRO</item>
+    </style>
+</resources>

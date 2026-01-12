@@ -1,0 +1,318 @@
+{
+    "android_play_store_link": "",
+    "ios_app_store_link": "",
+    "sticker_packs": [
+        {
+            "identifier": "stickers_pro_pack_1",
+            "name": "Dancing Stickers",
+            "publisher": "Stickers PRO",
+            "tray_image_file": "tray_icon.webp",
+            "publisher_email": "contact@stickerspro.com",
+            "animated_sticker_pack": true,
+            "stickers": [
+                {
+                    "image_file": "sticker_0.webp",
+                    "emojis": [
+                        "💃",
+                        "🎉"
+                    ]
+                },
+                {
+                    "image_file": "sticker_1.webp",
+                    "emojis": [
+                        "🦀",
+                        "🎵"
+                    ]
+                },
+                {
+                    "image_file": "sticker_2.webp",
+                    "emojis": [
+                        "🌭",
+                        "🕺"
+                    ]
+                },
+                {
+                    "image_file": "sticker_3.webp",
+                    "emojis": [
+                        "👽",
+                        "🕺"
+                    ]
+                },
+                {
+                    "image_file": "sticker_4.webp",
+                    "emojis": [
+                        "👶",
+                        "🕺"
+                    ]
+                },
+                {
+                    "image_file": "sticker_5.webp",
+                    "emojis": [
+                        "🤩",
+                        "💥"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "stickers_pro_pack_2",
+            "name": "Happy Stickers",
+            "publisher": "Stickers PRO",
+            "tray_image_file": "tray_icon.webp",
+            "publisher_email": "contact@stickerspro.com",
+            "animated_sticker_pack": true,
+            "stickers": [
+                {
+                    "image_file": "sticker_0.webp",
+                    "emojis": [
+                        "🦝",
+                        "🎶"
+                    ]
+                },
+                {
+                    "image_file": "sticker_1.webp",
+                    "emojis": [
+                        "🐱",
+                        "💻"
+                    ]
+                },
+                {
+                    "image_file": "sticker_2.webp",
+                    "emojis": [
+                        "🦦",
+                        "👋"
+                    ]
+                },
+                {
+                    "image_file": "sticker_3.webp",
+                    "emojis": [
+                        "🐎",
+                        "🏃"
+                    ]
+                },
+                {
+                    "image_file": "sticker_4.webp",
+                    "emojis": [
+                        "🐶",
+                        "🐕"
+                    ]
+                },
+                {
+                    "image_file": "sticker_5.webp",
+                    "emojis": [
+                        "🤔",
+                        "🔥"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "stickers_pro_pack_3",
+            "name": "Funny Stickers",
+            "publisher": "Stickers PRO",
+            "tray_image_file": "tray_icon.webp",
+            "publisher_email": "contact@stickerspro.com",
+            "animated_sticker_pack": true,
+            "stickers": [
+                {
+                    "image_file": "sticker_0.webp",
+                    "emojis": [
+                        "🤣",
+                        "😆"
+                    ]
+                },
+                {
+                    "image_file": "sticker_1.webp",
+                    "emojis": [
+                        "😜",
+                        "🤪"
+                    ]
+                },
+                {
+                    "image_file": "sticker_2.webp",
+                    "emojis": [
+                        "🤡",
+                        "👻"
+                    ]
+                },
+                {
+                    "image_file": "sticker_3.webp",
+                    "emojis": [
+                        "🧨",
+                        "✨"
+                    ]
+                },
+                {
+                    "image_file": "sticker_4.webp",
+                    "emojis": [
+                        "🦄",
+                        "✨"
+                    ]
+                },
+                {
+                    "image_file": "sticker_5.webp",
+                    "emojis": [
+                        "👻",
+                        "🎃"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "stickers_pro_pack_4",
+            "name": "Elite Stickers",
+            "publisher": "Stickers PRO",
+            "tray_image_file": "tray_icon.webp",
+            "publisher_email": "contact@stickerspro.com",
+            "animated_sticker_pack": true,
+            "stickers": [
+                {
+                    "image_file": "sticker_0.webp",
+                    "emojis": [
+                        "🎩",
+                        "👔"
+                    ]
+                },
+                {
+                    "image_file": "sticker_1.webp",
+                    "emojis": [
+                        "🍷",
+                        "🍸"
+                    ]
+                },
+                {
+                    "image_file": "sticker_2.webp",
+                    "emojis": [
+                        "💎",
+                        "💰"
+                    ]
+                },
+                {
+                    "image_file": "sticker_3.webp",
+                    "emojis": [
+                        "👑",
+                        "🏰"
+                    ]
+                },
+                {
+                    "image_file": "sticker_4.webp",
+                    "emojis": [
+                        "🦅",
+                        "🔱"
+                    ]
+                },
+                {
+                    "image_file": "sticker_5.webp",
+                    "emojis": [
+                        "⭐",
+                        "🌟"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "stickers_pro_pack_5",
+            "name": "Space & Party",
+            "publisher": "Stickers PRO",
+            "tray_image_file": "tray_icon.webp",
+            "publisher_email": "contact@stickerspro.com",
+            "animated_sticker_pack": true,
+            "stickers": [
+                {
+                    "image_file": "sticker_0.webp",
+                    "emojis": [
+                        "✨",
+                        "🌌"
+                    ]
+                },
+                {
+                    "image_file": "sticker_1.webp",
+                    "emojis": [
+                        "🎄",
+                        "🎅"
+                    ]
+                },
+                {
+                    "image_file": "sticker_2.webp",
+                    "emojis": [
+                        "🔥",
+                        "⛺"
+                    ]
+                },
+                {
+                    "image_file": "sticker_3.webp",
+                    "emojis": [
+                        "🥳",
+                        "🎈"
+                    ]
+                },
+                {
+                    "image_file": "sticker_4.webp",
+                    "emojis": [
+                        "🎇",
+                        "🎆"
+                    ]
+                },
+                {
+                    "image_file": "sticker_5.webp",
+                    "emojis": [
+                        "🍕",
+                        "🌀"
+                    ]
+                }
+            ]
+        },
+        {
+            "identifier": "stickers_pro_pack_6",
+            "name": "Pro Mix",
+            "publisher": "Stickers PRO",
+            "tray_image_file": "tray_icon.webp",
+            "publisher_email": "contact@stickerspro.com",
+            "animated_sticker_pack": true,
+            "stickers": [
+                {
+                    "image_file": "sticker_0.webp",
+                    "emojis": [
+                        "⚡",
+                        "🐀"
+                    ]
+                },
+                {
+                    "image_file": "sticker_1.webp",
+                    "emojis": [
+                        "💃",
+                        "🎉"
+                    ]
+                },
+                {
+                    "image_file": "sticker_2.webp",
+                    "emojis": [
+                        "🦀",
+                        "🎵"
+                    ]
+                },
+                {
+                    "image_file": "sticker_3.webp",
+                    "emojis": [
+                        "🌭",
+                        "🕺"
+                    ]
+                },
+                {
+                    "image_file": "sticker_4.webp",
+                    "emojis": [
+                        "👽",
+                        "🕺"
+                    ]
+                },
+                {
+                    "image_file": "sticker_5.webp",
+                    "emojis": [
+                        "👶",
+                        "🕺"
+                    ]
+                }
+            ]
+        }
+    ]
+}
